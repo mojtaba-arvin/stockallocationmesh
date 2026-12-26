@@ -1,4 +1,26 @@
-# GitHub Repository Bootstrap
+# StockAllocationMesh — historical traceability only
+
+**Disposition: MERGED into InventoryTransferForge. No separate product.**
+
+This repository is retained solely because the portfolio-wide 133-repository authorization created the GitHub destination. The historical inventory-allocation requirements previously tracked as AIIF RFS #061 were republished as current RFS #010 and consolidated into the canonical [InventoryTransferForge](https://github.com/mojtaba-arvin/inventorytransferforge) project.
+
+## Canonical product ownership
+
+- **Canonical repository:** [mojtaba-arvin/inventorytransferforge](https://github.com/mojtaba-arvin/inventorytransferforge)
+- **Current source:** AIIF RFS #010.
+- **Historical source:** AIIF RFS #061, preserved for traceability only.
+- **Product scope:** multi-echelon inventory allocation and inter-warehouse transfer decisions across factories, central warehouses, and regional warehouses.
+- **Portfolio disposition:** MERGE. This repository is not an adopter or independent implementation.
+
+The canonical product owns the requirements for factory/warehouse network balancing, demand assumptions, shortage/surplus detection, replenishment and transfer recommendations, service-level impact, economic ranking, data rights, pilot evidence, and acceptance criteria.
+
+## Explicit non-scope
+
+Do not implement a parallel inventory-allocation engine, optimizer, service, package, API, roadmap, or customer workflow here. Do not fork canonical backlog or acceptance criteria. Any future source clarification belongs in the private portfolio source record and must be reconciled into InventoryTransferForge.
+
+This repository contains no product functionality and makes no claims about allocation quality, cost savings, service levels, or operational outcomes.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
