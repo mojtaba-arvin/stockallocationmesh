@@ -1,6 +1,6 @@
 # StockAllocationMesh — historical traceability only
 
-<badge>MERGED</badge> into [InventoryTransferForge](https://github.com/mojtaba-arvin/inventorytransferforge). This repository is not a separate product.
+**Disposition: MERGED** into [InventoryTransferForge](https://github.com/mojtaba-arvin/inventorytransferforge). This repository is not a separate product.
 
 The repository is retained solely because the portfolio-wide 133-repository authorization created this GitHub destination. The historical inventory-allocation requirements previously tracked as AIIF RFS #061 were republished as current RFS #010 and consolidated into the canonical InventoryTransferForge project.
 
